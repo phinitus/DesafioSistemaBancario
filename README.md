@@ -1,2 +1,2 @@
 # DesafioSistemaBancario
-Criar um sistema bancário com as aoperações: sacar, depositar e vizualizar extrato.
+Criar um sistema bancário com as operações: sacar, depositar e vizualizar extrato.
